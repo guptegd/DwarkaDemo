@@ -4,7 +4,8 @@
 const BODY = "#8a2f14";
 const DARK = "#3b1204";
 const GOLD = "#f2b134";
-const FAR = "#e2832a";
+const FAR = "#4f9a52";
+const FAR_SHRINE = "#3e7f43";
 
 /** A curved spire (shikhara) standing on its base at (cx, base), with a ribbed top and a kalash. */
 function Spire({ cx, base, w, h, fill, bands = true }: { cx: number; base: number; w: number; h: number; fill: string; bands?: boolean }) {
@@ -51,10 +52,10 @@ export function Temple({ className }: { className?: string }) {
       {/* hills and distant shrines */}
       <path d="M0 300V232Q200 196 400 228T800 222T1200 226T1600 214V300Z" fill={FAR} />
       <g opacity=".9">
-        <rect x="140" y="216" width="56" height="20" fill="#cf6a1f" />
-        <Spire cx={168} base={216} w={52} h={58} fill="#cf6a1f" bands={false} />
-        <rect x="1390" y="208" width="56" height="20" fill="#cf6a1f" />
-        <Spire cx={1418} base={208} w={52} h={58} fill="#cf6a1f" bands={false} />
+        <rect x="140" y="216" width="56" height="20" fill={FAR_SHRINE} />
+        <Spire cx={168} base={216} w={52} h={58} fill={FAR_SHRINE} bands={false} />
+        <rect x="1390" y="208" width="56" height="20" fill={FAR_SHRINE} />
+        <Spire cx={1418} base={208} w={52} h={58} fill={FAR_SHRINE} bands={false} />
       </g>
 
       {/* side shrines */}

@@ -15,7 +15,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
 
   return (
     <main className="flex grow flex-col">
-      <section className={`hero relative flex flex-col overflow-hidden ${found ? "" : "grow"}`}>
+      <section className={`hero-green relative flex flex-col overflow-hidden ${found ? "" : "grow"}`}>
         {!user && <Link href="/login" className="absolute right-4 top-3 z-10 text-sm font-semibold text-maroon underline md:hidden">Log in</Link>}
         <div className="wrap relative z-10 grid grow content-center justify-items-center gap-6 py-12 text-center">
           <h1 className="text-4xl font-semibold text-maroon md:text-5xl">Dwarkadhum</h1>
