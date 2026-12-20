@@ -1,0 +1,16 @@
+{
+  "type": "shloka", "title": "Japakusuma Sankasham", "title_dev": "जपाकुसुमसङ्काशं", "language": "sa", "minutes": 1,
+  "intro": "A one-verse prayer to Surya, the Sun, red as the hibiscus flower, the enemy of darkness. It is the first verse of the Navagraha Stotram.",
+  "origin": "The first verse of the Navagraha Stotram, traditionally credited to the sage Vyasa.",
+  "rights": "Ancient Sanskrit verse. The meaning is written for this site.",
+  "recite": "Said at sunrise facing the east, especially while offering water to the Sun (arghya), and on Sundays. Many repeat it 7 or 12 times. It is also recited as part of the full Navagraha Stotram.",
+  "labels": { "god": ["surya", "navagraha"], "problem": ["health", "career-support"], "time": ["before-sunrise", "after-sunrise"] },
+  "verses": [
+    { "dev": "जपाकुसुमसङ्काशं काश्यपेयं महाद्युतिम् ।\nतमोऽरिं सर्वपापघ्नं प्रणतोऽस्मि दिवाकरम् ॥", "meaning": "Red like the hibiscus flower, son of the sage Kashyapa, of great brilliance, enemy of darkness, destroyer of all sins: I bow to Divakara, the maker of day." }
+  ],
+  "sources": [
+    { "title": "Sanskrit Documents, Navagraha Stotram", "url": "https://sanskritdocuments.org/doc_z_misc_navagraha/navanew.html", "compared": "Verse 1. Matches." },
+    { "title": "Stotra Nidhi, Navagraha Stotram", "url": "https://stotranidhi.com/navagraha-stotram-in-sanskrit/", "compared": "Verse 1. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

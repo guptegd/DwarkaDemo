@@ -1,0 +1,83 @@
+{
+  "god": {
+    "Shiva and family": [
+      ["shiva", "Shiva", "शिव", "Mahadev Shankar Bholenath Rudra"],
+      ["ganesh", "Ganesh", "गणेश", "Ganapati Ganpati Vinayak Gajanan Vighnaharta"],
+      ["kartikeya", "Kartikeya", "कार्तिकेय", "Murugan Skanda Subramanya"],
+      ["kaal-bhairav", "Kaal Bhairav", "काल भैरव", "Bhairava"],
+      ["khandoba", "Khandoba", "खंडोबा", "Malhari Martand"],
+      ["ayyappa", "Ayyappa", "अय्यप्पा", "Sastha"]
+    ],
+    "Vishnu and his forms": [
+      ["vishnu", "Vishnu", "विष्णु", "Narayan Hari Govind Govinda"],
+      ["ram", "Ram", "राम", "Raghav Ramchandra"],
+      ["krishna", "Krishna", "कृष्ण", "Gopal Dwarkadhish Govind Kanha"],
+      ["narasimha", "Narasimha", "नरसिंह", "Narsingh Nrisimha"],
+      ["vaman", "Vaman", "वामन", "Trivikram"],
+      ["parashuram", "Parashuram", "परशुराम", "Bhargav"],
+      ["vitthal", "Vitthal", "विठ्ठल", "Vithoba Pandurang"],
+      ["venkateshwara", "Venkateshwara (Balaji)", "वेंकटेश्वर", "Tirupati Srinivasa"],
+      ["jagannath", "Jagannath", "जगन्नाथ", ""],
+      ["satyanarayan", "Satyanarayan", "सत्यनारायण", ""]
+    ],
+    "Goddesses": [
+      ["laxmi", "Laxmi", "लक्ष्मी", "Lakshmi Mahalaxmi Mahalakshmi Shri"],
+      ["parvati", "Parvati", "पार्वती", "Gauri Uma"],
+      ["saraswati", "Saraswati", "सरस्वती", "Sharada"],
+      ["durga", "Durga", "दुर्गा", "Amba Bhavani Devi"],
+      ["kali", "Kali", "काली", "Mahakali"],
+      ["gayatri", "Gayatri", "गायत्री", "Savitri"],
+      ["annapurna", "Annapurna", "अन्नपूर्णा", ""],
+      ["sita", "Sita", "सीता", "Janaki"],
+      ["radha", "Radha", "राधा", "Radhika"],
+      ["santoshi-mata", "Santoshi Mata", "संतोषी माता", "Maa"],
+      ["tulsi", "Tulsi", "तुलसी", "Tulasi Vrinda"],
+      ["ganga", "Ganga", "गंगा", "Bhagirathi"]
+    ],
+    "Other gods": [
+      ["brahma", "Brahma", "ब्रह्मा", ""],
+      ["hanuman", "Hanuman", "हनुमान", "Maruti Bajrang Anjaneya"],
+      ["surya", "Surya", "सूर्य", "Aditya Sun"],
+      ["chandra", "Chandra", "चंद्र", "Moon Som"],
+      ["shani", "Shani", "शनि", "Saturn"],
+      ["navagraha", "Navagraha", "नवग्रह", "Planets"],
+      ["kubera", "Kubera", "कुबेर", ""],
+      ["dhanvantari", "Dhanvantari", "धन्वंतरि", ""],
+      ["vishwakarma", "Vishwakarma", "विश्वकर्मा", ""]
+    ],
+    "Gurus and saints": [
+      ["dattatreya", "Dattatreya", "दत्तात्रेय", "Datta Guru"],
+      ["swami-samarth", "Shree Swami Samarth", "श्री स्वामी समर्थ", "Akkalkot"],
+      ["sai-baba", "Sai Baba", "साई बाबा", "Shirdi"],
+      ["gajanan-maharaj", "Gajanan Maharaj", "गजानन महाराज", "Shegaon"]
+    ]
+  },
+  "festival": [
+    ["holi", "Holi", "होळी", "Holika"],
+    ["diwali", "Diwali", "दिवाळी", "Deepavali Dipawali"],
+    ["ekadashi", "Ekadashi", "एकादशी", "Gyaras"],
+    ["amavasya", "Amavasya", "अमावस्या", "New moon"],
+    ["ram-navami", "Ram Navami", "राम नवमी", "Navmi"],
+    ["hanuman-jayanti", "Hanuman Jayanti", "हनुमान जयंती", ""],
+    ["mahashivratri", "Mahashivratri", "महाशिवरात्री", "Shivratri"],
+    ["ganesh-chaturthi", "Ganesh Chaturthi", "गणेश चतुर्थी", "Ganeshotsav"],
+    ["navratri", "Navratri", "नवरात्री", "Navaratri Dussehra"],
+    ["guru-purnima", "Guru Purnima", "गुरु पौर्णिमा", ""]
+  ],
+  "problem": [
+    ["mental-stress", "Mental stress", "मानसिक ताण", "Worry anxiety fear peace", "If worry or low mood is affecting daily life, please also talk to a doctor or counsellor."],
+    ["financial-difficulty", "Financial difficulty", "आर्थिक अडचण", "Money debt wealth"],
+    ["child-bearing", "Child bearing", "संतान प्राप्ती", "Pregnancy children baby", "Please also see a doctor about pregnancy or difficulty conceiving."],
+    ["career-support", "Career support", "करिअर", "Job work business interview"],
+    ["enemies", "Enemies and protection", "शत्रू आणि संरक्षण", "Enemy protect"],
+    ["health", "Health", "आरोग्य", "Illness healing", "Prayer can go alongside medical care. Please see a doctor about any illness."],
+    ["studies", "Studies", "अभ्यास", "Exam education student learning"]
+  ],
+  "time": [
+    ["before-sunrise", "Before sunrise", "सूर्योदयापूर्वी", "Early morning waking"],
+    ["after-sunrise", "After sunrise", "सूर्योदयानंतर", "Morning"],
+    ["before-sunset", "Before sunset", "सूर्यास्तापूर्वी", "Afternoon evening"],
+    ["after-sunset", "After sunset", "सूर्यास्तानंतर", "Evening night"],
+    ["any-time", "Any time", "कधीही", "Anytime"]
+  ]
+}

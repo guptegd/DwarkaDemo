@@ -1,0 +1,25 @@
+{
+  "type": "stotra", "title": "Lingashtakam", "title_dev": "लिङ्गाष्टकम्", "language": "sa", "minutes": 4,
+  "intro": "Eight verses praising the Shiva linga, the formless symbol of Shiva, each ending 'I bow to that Sadashiva linga'. A ninth verse gives the fruit of reciting it. Its simple, flowing lines make it one of the most loved Shiva hymns.",
+  "origin": "Traditional. The author is not known; it is sometimes credited to Adi Shankaracharya.",
+  "rights": "Traditional Sanskrit hymn. The meanings are written for this site.",
+  "recite": "Recited on Mondays, during Pradosh, through Shravan and on Mahashivratri, often while offering water, milk or bel leaves to the linga. The last verse says to recite it near Shiva, that is, before a linga or a picture of Shiva. Once is usual.",
+  "labels": { "god": ["shiva"], "festival": ["mahashivratri"], "problem": ["mental-stress", "health"], "time": ["after-sunrise", "after-sunset"] },
+  "variants": "Verse 2 is also read कामदहन, verse 3 सर्वसुगन्ध, and verse 7 अष्टदरिद्रविनाशित.",
+  "verses": [
+    { "dev": "ब्रह्ममुरारिसुरार्चितलिङ्गं निर्मलभासितशोभितलिङ्गम् ।\nजन्मजदुःखविनाशकलिङ्गं तत्प्रणमामि सदाशिवलिङ्गम् ॥", "meaning": "The linga worshipped by Brahma, Vishnu and the gods, shining and pure, which destroys the sorrow of being born: I bow to that Sadashiva linga." },
+    { "dev": "देवमुनिप्रवरार्चितलिङ्गं कामदहं करुणाकरलिङ्गम् ।\nरावणदर्पविनाशनलिङ्गं तत्प्रणमामि सदाशिवलिङ्गम् ॥", "meaning": "The linga worshipped by the gods and the greatest sages, which burned away desire and is full of compassion, which humbled the pride of Ravana: I bow to that Sadashiva linga." },
+    { "dev": "सर्वसुगन्धिसुलेपितलिङ्गं बुद्धिविवर्धनकारणलिङ्गम् ।\nसिद्धसुरासुरवन्दितलिङ्गं तत्प्रणमामि सदाशिवलिङ्गम् ॥", "meaning": "The linga anointed with every kind of fragrance, which helps the mind grow in wisdom, and which is honoured by the perfected ones, the gods and the demons: I bow to that Sadashiva linga." },
+    { "dev": "कनकमहामणिभूषितलिङ्गं फणिपतिवेष्टितशोभितलिङ्गम् ।\nदक्षसुयज्ञविनाशनलिङ्गं तत्प्रणमामि सदाशिवलिङ्गम् ॥", "meaning": "The linga adorned with gold and great jewels, beautiful with the king of serpents coiled around it, which ended the sacrifice of Daksha: I bow to that Sadashiva linga." },
+    { "dev": "कुङ्कुमचन्दनलेपितलिङ्गं पङ्कजहारसुशोभितलिङ्गम् ।\nसञ्चितपापविनाशनलिङ्गं तत्प्रणमामि सदाशिवलिङ्गम् ॥", "meaning": "The linga smeared with kumkum and sandal paste, lovely with garlands of lotuses, which destroys sins gathered over many lives: I bow to that Sadashiva linga." },
+    { "dev": "देवगणार्चितसेवितलिङ्गं भावैर्भक्तिभिरेव च लिङ्गम् ।\nदिनकरकोटिप्रभाकरलिङ्गं तत्प्रणमामि सदाशिवलिङ्गम् ॥", "meaning": "The linga worshipped and served by the hosts of gods with heartfelt devotion, which shines like a crore suns: I bow to that Sadashiva linga." },
+    { "dev": "अष्टदलोपरिवेष्टितलिङ्गं सर्वसमुद्भवकारणलिङ्गम् ।\nअष्टदरिद्रविनाशनलिङ्गं तत्प्रणमामि सदाशिवलिङ्गम् ॥", "meaning": "The linga set upon an eight-petalled lotus, the cause from which everything arises, which destroys the eight kinds of poverty: I bow to that Sadashiva linga." },
+    { "dev": "सुरगुरुसुरवरपूजितलिङ्गं सुरवनपुष्पसदार्चितलिङ्गम् ।\nपरात्परं परमात्मकलिङ्गं तत्प्रणमामि सदाशिवलिङ्गम् ॥", "meaning": "The linga worshipped by Brihaspati, teacher of the gods, and by the best of the gods, always offered flowers from the heavenly gardens, higher than the highest, the supreme Self: I bow to that Sadashiva linga." },
+    { "dev": "लिङ्गाष्टकमिदं पुण्यं यः पठेच्छिवसन्निधौ ।\nशिवलोकमवाप्नोति शिवेन सह मोदते ॥", "meaning": "Whoever recites these eight sacred verses on the linga near Shiva reaches the world of Shiva and rejoices with him." }
+  ],
+  "sources": [
+    { "title": "Sanskrit Documents", "url": "https://sanskritdocuments.org/doc_shiva/lingashh.html", "compared": "All 9 verses. Matches." },
+    { "title": "Vignanam", "url": "https://vignanam.org/veda/lingashtakam-devanagari.html", "compared": "All 9 verses. Small differences are listed under other readings." }
+  ],
+  "review": { "status": "draft" }
+}

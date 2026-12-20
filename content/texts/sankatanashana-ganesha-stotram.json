@@ -1,0 +1,24 @@
+{
+  "type": "stotra", "title": "Sankatanashana Ganesha Stotram", "title_dev": "सङ्कटनाशनगणपतिस्तोत्रम्", "language": "sa", "minutes": 3,
+  "intro": "Known by its first words, Pranamya Shirasa Devam. It gives twelve names of Ganesh and promises freedom from obstacles and trouble (sankat). It is one of the most widely recited Ganesh prayers in Maharashtra.",
+  "origin": "Credited to the sage Narada, in the Narada Purana.",
+  "rights": "Ancient Sanskrit hymn. The meanings are written for this site.",
+  "recite": "Recited every day in many homes, and especially on Sankashti Chaturthi (the fourth day after the full moon), on Tuesdays and through Ganesh Chaturthi. The fifth verse recommends reciting it at the three junctions of the day: dawn, noon and dusk. Many recite it 1, 11 or 21 times on Sankashti before breaking the fast at moonrise.",
+  "labels": { "god": ["ganesh"], "festival": ["ganesh-chaturthi"], "problem": ["career-support", "studies", "mental-stress", "child-bearing"], "time": ["after-sunrise", "after-sunset"] },
+  "variants": "Verse 5 also ends सर्वसिद्धिश्च जायते or सर्वसिद्धिकरं परम्. Some books read गौरीपुत्र and नित्यायुष्कामार्थ in verse 1, विघ्नराजं च and धूम्रवर्ण in verse 3, and अष्टाभ्यो in verse 8.",
+  "verses": [
+    { "dev": "प्रणम्य शिरसा देवं गौरीपुत्रं विनायकम् ।\nभक्तावासं स्मरेन्नित्यमायुःकामार्थसिद्धये ॥", "meaning": "Bowing my head to the god Vinayaka, the son of Gauri, who dwells in the hearts of his devotees, one should remember him every day for long life, fulfilled wishes and prosperity." },
+    { "dev": "प्रथमं वक्रतुण्डं च एकदन्तं द्वितीयकम् ।\nतृतीयं कृष्णपिङ्गाक्षं गजवक्त्रं चतुर्थकम् ॥", "meaning": "His first name is Vakratunda, the one with the curved trunk; second, Ekadanta, the one-tusked; third, Krishnapingaksha, the one with dark and tawny eyes; fourth, Gajavaktra, the elephant-faced." },
+    { "dev": "लम्बोदरं पञ्चमं च षष्ठं विकटमेव च ।\nसप्तमं विघ्नराजेन्द्रं धूम्रवर्णं तथाष्टमम् ॥", "meaning": "Fifth, Lambodara, the big-bellied; sixth, Vikata, the mighty and unusual one; seventh, Vighnarajendra, lord over all obstacles; eighth, Dhumravarna, the smoke-coloured." },
+    { "dev": "नवमं भालचन्द्रं च दशमं तु विनायकम् ।\nएकादशं गणपतिं द्वादशं तु गजाननम् ॥", "meaning": "Ninth, Bhalachandra, who wears the moon on his forehead; tenth, Vinayaka, the supreme leader; eleventh, Ganapati, lord of the ganas; twelfth, Gajanana, the elephant-faced one." },
+    { "dev": "द्वादशैतानि नामानि त्रिसन्ध्यं यः पठेन्नरः ।\nन च विघ्नभयं तस्य सर्वसिद्धिकरः प्रभुः ॥", "meaning": "Whoever recites these twelve names at dawn, noon and dusk has no fear of obstacles, and the Lord brings them success in everything." },
+    { "dev": "विद्यार्थी लभते विद्यां धनार्थी लभते धनम् ।\nपुत्रार्थी लभते पुत्रान्मोक्षार्थी लभते गतिम् ॥", "meaning": "One who seeks learning gains learning, one who seeks wealth gains wealth, one who longs for children is blessed with children, and one who seeks liberation reaches the highest goal." },
+    { "dev": "जपेद्गणपतिस्तोत्रं षड्भिर्मासैः फलं लभेत् ।\nसंवत्सरेण सिद्धिं च लभते नात्र संशयः ॥", "meaning": "One who recites this hymn to Ganapati sees its fruit within six months, and within a year gains complete success. Of this there is no doubt." },
+    { "dev": "अष्टभ्यो ब्राह्मणेभ्यश्च लिखित्वा यः समर्पयेत् ।\nतस्य विद्या भवेत्सर्वा गणेशस्य प्रसादतः ॥", "meaning": "One who writes out this hymn and gives it to eight learned people gains all knowledge, by the grace of Ganesh." }
+  ],
+  "sources": [
+    { "title": "Sanskrit Documents, Ganesha Stotram from the Narada Purana", "url": "https://sanskritdocuments.org/doc_ganesha/ganesha8.html", "compared": "All 8 verses. Matches." },
+    { "title": "shlokam.org", "url": "https://shlokam.org/shloka/sankata-nashana-ganesha-stotram.htm", "compared": "All 8 verses. Small differences are listed under other readings." }
+  ],
+  "review": { "status": "draft" }
+}

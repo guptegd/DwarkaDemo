@@ -1,0 +1,16 @@
+{
+  "type": "shloka", "title": "Saraswati Namastubhyam", "title_dev": "सरस्वति नमस्तुभ्यं", "language": "sa", "minutes": 1,
+  "intro": "A one-verse prayer to Saraswati said before beginning to study. It is often the first shloka a child learns at school.",
+  "origin": "Traditional verse, also found as verse 5 of the Saraswati Stotram attributed to the sage Agastya.",
+  "rights": "Traditional Sanskrit verse, in common use for generations. The meaning is written for this site.",
+  "recite": "Say it once before opening your books, before an exam, or at the start of a new course. It is also said at Vidyarambh, a child's first lesson, on Vijayadashami or Vasant Panchami.",
+  "labels": { "god": ["saraswati"], "festival": ["navratri"], "problem": ["studies"], "time": ["any-time", "after-sunrise"] },
+  "verses": [
+    { "dev": "सरस्वति नमस्तुभ्यं वरदे कामरूपिणि ।\nविद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा ॥", "meaning": "Saraswati, I bow to you, giver of blessings, who takes any form you wish. I am about to begin my studies; may I always succeed." }
+  ],
+  "sources": [
+    { "title": "shlokam.org, Sarasvati Stotram", "url": "https://shlokam.org/sarasvatistotram", "compared": "Verse 5. Matches." },
+    { "title": "Green Message", "url": "https://www.greenmesg.org/mantras_slokas/devi_saraswati-saraswati_namastubhyam.php", "compared": "The whole verse. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

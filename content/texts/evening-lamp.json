@@ -1,0 +1,23 @@
+{
+  "type": "ritual", "title": "Evening lamp lighting", "title_dev": "सायं दीप प्रज्वलन", "language": "sa", "minutes": 5,
+  "intro": "A daily ritual of lighting a lamp at dusk before the home shrine, with the verses known as Shubham Karoti Kalyanam.",
+  "origin": "Household custom. The verses are traditional and their author is not known.",
+  "rights": "Traditional verses. The steps are written for this site.",
+  "labels": { "god": ["laxmi", "vishnu"], "festival": ["diwali"], "problem": ["mental-stress", "health"], "time": ["before-sunset", "after-sunset"] },
+  "who": "A family can do this on its own. No priest is needed.",
+  "caution": "Keep the lamp on a steady, heatproof plate, away from curtains and children. Do not leave it burning when no one is at home or awake.",
+  "variants": "Families differ on the wording. Some say धनसम्पदः in the first verse, and सन्ध्यादीप in the last line. Some light the lamp just before sunset, others just after.",
+  "things": ["Lamp (diya or samai)", "Ghee or oil", "Cotton wick", "Matches", "Incense, if you like"],
+  "steps": [
+    { "title": "Get ready", "body": "Wash your hands, feet and face. Clean the shrine and place the lamp on its plate." },
+    { "title": "Light the lamp", "body": "Fill the lamp with ghee or oil, set the wick and light it. Place it before the deity." },
+    { "title": "Recite the first verse", "body": "Join your hands and look at the flame.", "dev": "शुभं करोति कल्याणमारोग्यं धनसम्पदा ।\nशत्रुबुद्धिविनाशाय दीपज्योतिर्नमोऽस्तु ते ॥" },
+    { "title": "Recite the second verse", "body": "Continue with joined hands.", "dev": "दीपज्योतिः परब्रह्म दीपज्योतिर्जनार्दनः ।\nदीपो हरतु मे पापं दीपज्योतिर्नमोऽस्तु ते ॥" },
+    { "title": "Bow", "body": "Bow to the lamp and to the deity, then to the elders of the house. Many families sit together for a few quiet minutes or sing an aarti." }
+  ],
+  "sources": [
+    { "title": "Green Message", "url": "https://www.greenmesg.org/stotras/others/shubham_karoti_kalyanam.php", "compared": "Both verses" },
+    { "title": "Arunachala Ashrama archive", "url": "https://archive.arunachala.org/peace-portal/shubham-karoti-kalyanam", "compared": "Both verses" }
+  ],
+  "review": { "status": "draft" }
+}

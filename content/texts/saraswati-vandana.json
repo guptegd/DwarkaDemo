@@ -1,0 +1,20 @@
+{
+  "type": "stotra", "title": "Ya Kundendu Tushara Hara Dhavala", "title_dev": "या कुन्देन्दुतुषारहारधवला", "language": "sa", "minutes": 2,
+  "intro": "Two meditation verses describing Saraswati, goddess of learning, music and speech, dressed in white and holding the veena. They are sung in schools across India as the morning prayer.",
+  "origin": "Traditional dhyana verses. The first is part of the Saraswati Stotram attributed to the sage Agastya.",
+  "variants": "Many schools sing सदा वन्दिता in place of सदा पूजिता in verse 1, and some books read शुभ्रवस्त्रान्विता. Verse 2 is also sung स्फाटिकमालिकां विदधतीं.",
+  "rights": "Traditional Sanskrit verses. The meanings are written for this site.",
+  "recite": "Recited each morning before study, at school assemblies, before music practice, and on Vasant Panchami, Saraswati's festival. Many students say it before exams. Once is usual.",
+  "labels": { "god": ["saraswati"], "festival": ["navratri"], "problem": ["studies", "career-support"], "time": ["before-sunrise", "after-sunrise"] },
+  "verses": [
+    { "dev": "या कुन्देन्दुतुषारहारधवला या शुभ्रवस्त्रावृता\nया वीणावरदण्डमण्डितकरा या श्वेतपद्मासना ।\nया ब्रह्माच्युतशङ्करप्रभृतिभिर्देवैः सदा पूजिता\nसा मां पातु सरस्वती भगवती निःशेषजाड्यापहा ॥", "meaning": "She who is white as jasmine, the moon, snow and a pearl necklace, who is dressed in white, whose hands are graced by the fine veena, who sits on a white lotus, who is always worshipped by Brahma, Vishnu, Shiva and the other gods: may that goddess Saraswati, who removes all dullness of mind, protect me." },
+    { "dev": "शुक्लां ब्रह्मविचारसारपरमामाद्यां जगद्व्यापिनीं\nवीणापुस्तकधारिणीमभयदां जाड्यान्धकारापहाम् ।\nहस्ते स्फाटिकमालिकां च दधतीं पद्मासने संस्थितां\nवन्दे तां परमेश्वरीं भगवतीं बुद्धिप्रदां शारदाम् ॥", "meaning": "Pure white, the very essence of the search for truth, the first one, present throughout the world, holding a veena and a book, granting freedom from fear, removing the darkness of ignorance, holding a crystal rosary, seated on a lotus: I bow to Sharada, the supreme goddess who gives understanding." }
+  ],
+  "sources": [
+    { "title": "Vaidika Vignanam, Saraswati Stotram", "url": "https://vignanam.org/samskritam/saraswati-stotram.html", "compared": "Verse 1. Matches." },
+    { "title": "shlokam.org", "url": "https://shlokam.org/shloka/yaakundhendhu-thushara-hara.htm", "compared": "Verse 1. Matches." },
+    { "title": "Green Message", "url": "https://greenmesg.org/stotras/saraswati/shuklam_brahma_vicara_sara.php", "compared": "Verse 2. Matches." },
+    { "title": "shlokam.org, Shuklam Brahma", "url": "https://shlokam.org/shuklambrahma/", "compared": "Verse 2. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "shloka", "title": "Atulita Baladhamam", "title_dev": "अतुलितबलधामं", "language": "sa", "minutes": 1,
+  "intro": "A Sanskrit verse to Hanuman, describing him as a mountain of strength and a fire to the forest of demons. It is often recited before the Hanuman Chalisa.",
+  "origin": "Composed by Goswami Tulsidas (16th century) as an opening verse of the Sundar Kand in his Ramcharitmanas.",
+  "rights": "Written in the 16th century, long out of copyright. The meaning is written for this site.",
+  "recite": "Recited on Tuesdays and Saturdays and on Hanuman Jayanti, often before the Hanuman Chalisa or the Sundar Kand. Once is usual.",
+  "labels": { "god": ["hanuman"], "festival": ["hanuman-jayanti"], "problem": ["enemies", "health", "mental-stress"], "time": ["after-sunrise", "after-sunset"] },
+  "variants": "Some books end it वातात्मजं नमामि.",
+  "verses": [
+    { "dev": "अतुलितबलधामं हेमशैलाभदेहं\nदनुजवनकृशानुं ज्ञानिनामग्रगण्यम् ।\nसकलगुणनिधानं वानराणामधीशं\nरघुपतिप्रियभक्तं वातजातं नमामि ॥", "meaning": "Home of strength beyond compare, his body shining like a golden mountain, a fire to the forest of demons, foremost among the wise, a treasury of every virtue, lord of the monkeys, the beloved devotee of Ram, son of the wind god: I bow to Hanuman." }
+  ],
+  "sources": [
+    { "title": "Sanskrit Documents, Ramcharitmanas Sundar Kand", "url": "https://sanskritdocuments.org/doc_z_otherlang_hindi/sundarakaaNDa.html", "compared": "Opening verse 3. Matches." },
+    { "title": "shlokam.org", "url": "https://shlokam.org/shloka/atulita-bala-dhamam.htm", "compared": "The whole verse. Matches, except the ending listed under other readings." }
+  ],
+  "review": { "status": "draft" }
+}

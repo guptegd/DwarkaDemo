@@ -1,0 +1,15 @@
+{
+  "type": "shloka", "title": "Karagre Vasate Lakshmi", "title_dev": "कराग्रे वसते लक्ष्मीः", "language": "sa", "minutes": 1,
+  "intro": "A morning verse, traditionally recited on waking while looking at the open palms.",
+  "origin": "Traditional Sanskrit verse. The author is not known.",
+  "rights": "Traditional verse with no known author, in common use for generations.",
+  "labels": { "god": ["laxmi", "saraswati", "vishnu"], "problem": ["financial-difficulty", "studies"], "time": ["before-sunrise"] },
+  "variants": "Some Marathi collections place Saraswati at the base of the palm and Govinda in the middle: करमूले सरस्वती, करमध्ये तु गोविन्दः.",
+  "recite": "Say it once on waking, before getting out of bed. Rub the palms together, hold them open in front of you like a book, look at them while you say the verse, then touch them to your eyes.",
+  "verses": [{ "dev": "कराग्रे वसते लक्ष्मीः करमध्ये सरस्वती ।\nकरमूले तु गोविन्दः प्रभाते करदर्शनम् ॥", "meaning": "Laxmi lives at the tips of the fingers, Saraswati in the middle of the hand, and Govinda at its base. So look at your hands at daybreak." }],
+  "sources": [
+    { "title": "Balagokulam, HSS", "url": "https://balagokulam.hssus.org/course/tvameva-maata-2", "compared": "Both lines" },
+    { "title": "Arogya Yoga School", "url": "https://www.arogyayogaschool.com/blog/?p=4248", "compared": "Both lines" }
+  ],
+  "review": { "status": "draft" }
+}

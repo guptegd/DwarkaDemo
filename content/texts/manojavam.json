@@ -1,0 +1,17 @@
+{
+  "type": "shloka", "title": "Manojavam Marutatulyavegam", "title_dev": "मनोजवं मारुततुल्यवेगम्", "language": "sa", "minutes": 1,
+  "intro": "The best-known short prayer to Hanuman, praising his speed, wisdom and self-control, and taking refuge in him as Ram's messenger.",
+  "origin": "Traditional verse, also found near the end of the Ram Raksha Stotra.",
+  "rights": "Traditional Sanskrit verse. The meaning is written for this site.",
+  "recite": "Recited on Tuesdays and Saturdays, on Hanuman Jayanti, before a journey, an exam or a difficult task, and in Hanuman temples. Say it once, or 11 times for a special prayer.",
+  "labels": { "god": ["hanuman"], "festival": ["hanuman-jayanti"], "problem": ["enemies", "studies", "mental-stress"], "time": ["after-sunrise", "any-time"] },
+  "variants": "Many people end it श्रीरामदूतं शिरसा नमामि (I bow my head to Shri Ram's messenger).",
+  "verses": [
+    { "dev": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम् ।\nवातात्मजं वानरयूथमुख्यं श्रीरामदूतं शरणं प्रपद्ये ॥", "meaning": "Swift as the mind, fast as the wind, master of his senses, foremost among the wise, son of the wind god, chief of the monkey army, messenger of Shri Ram: I take refuge in him." }
+  ],
+  "sources": [
+    { "title": "shlokam.org", "url": "https://shlokam.org/shloka/manojavam-maruthathulyavegam.htm", "compared": "The whole verse. Matches, except the ending listed under other readings." },
+    { "title": "Sanskrit Documents, Ram Raksha Stotra", "url": "https://sanskritdocuments.org/doc_raama/rraksha.html", "compared": "The whole verse. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

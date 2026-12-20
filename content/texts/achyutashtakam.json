@@ -1,0 +1,25 @@
+{
+  "type": "stotra", "title": "Achyutashtakam", "title_dev": "अच्युताष्टकम्", "language": "sa", "minutes": 4,
+  "intro": "Eight verses that string together the names of Vishnu in his forms as Krishna and Ram, opening with the well-known line Achyutam Keshavam Rama Narayanam. Its swinging rhythm makes it popular as a bhajan.",
+  "origin": "Traditionally credited to Adi Shankaracharya (8th century).",
+  "rights": "Ancient Sanskrit hymn. The meanings are written for this site.",
+  "recite": "Sung or recited in morning or evening prayers, on Ekadashi and Thursdays, and through Janmashtami and Ram Navami. The first verse alone is often sung as a bhajan, repeated many times. The whole hymn is usually recited once.",
+  "labels": { "god": ["vishnu", "krishna", "ram"], "festival": ["ekadashi"], "problem": ["mental-stress", "enemies"], "time": ["after-sunrise", "after-sunset"] },
+  "variants": "Verse 2 is also read नन्दनं सन्दधे. Verse 3 is also read वल्लवी or बल्लवी. Verse 6 is also read धेनुकारिष्टकोऽनिष्टकृद्द्वेषिणां. Verse 7 is also read विद्युदुद्योतवान्.",
+  "verses": [
+    { "dev": "अच्युतं केशवं रामनारायणं कृष्णदामोदरं वासुदेवं हरिम् ।\nश्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे ॥", "meaning": "I worship Achyuta the unfailing, Keshava, Rama and Narayana, Krishna and Damodara, Vasudeva and Hari, Shridhara who holds Laxmi, Madhava, beloved of the gopis, and Ramachandra, lord of Janaki." },
+    { "dev": "अच्युतं केशवं सत्यभामाधवं माधवं श्रीधरं राधिकाराधितम् ।\nइन्दिरामन्दिरं चेतसा सुन्दरं देवकीनन्दनं नन्दजं सन्दधे ॥", "meaning": "In my heart I hold Achyuta, Keshava, husband of Satyabhama, Madhava, Shridhara, worshipped by Radha, the home of Laxmi, beautiful in mind, the joy of Devaki and the son of Nanda." },
+    { "dev": "विष्णवे जिष्णवे शङ्खिने चक्रिणे रुक्मिणीरागिणे जानकीजानये ।\nवल्लवीवल्लभायार्चितायात्मने कंसविध्वंसिने वंशिने ते नमः ॥", "meaning": "Salutations to you, Vishnu the all-pervading and victorious, who holds the conch and the discus, who loves Rukmini, who is the husband of Janaki, beloved of the cowherd women, worshipped by all, the Self of all, destroyer of Kamsa, player of the flute." },
+    { "dev": "कृष्ण गोविन्द हे राम नारायण श्रीपते वासुदेवाजित श्रीनिधे ।\nअच्युतानन्त हे माधवाधोक्षज द्वारकानायक द्रौपदीरक्षक ॥", "meaning": "O Krishna, Govinda, Rama, Narayana, lord of Laxmi, Vasudeva, the unconquered, treasure of good fortune, Achyuta, endless one, Madhava, Adhokshaja beyond the senses, lord of Dwarka, protector of Draupadi." },
+    { "dev": "राक्षसक्षोभितः सीतया शोभितो दण्डकारण्यभूपुण्यताकारणः ।\nलक्ष्मणेनान्वितो वानरैः सेवितोऽगस्त्यसम्पूजितो राघवः पातु माम् ॥", "meaning": "May Raghava protect me: he who was troubled by demons yet shone beside Sita, who made the Dandaka forest holy, who was accompanied by Lakshmana, served by the monkeys and worshipped by the sage Agastya." },
+    { "dev": "धेनुकारिष्टकानिष्टकृद्द्वेषिहा केशिहा कंसहृद्वंशिकावादकः ।\nपूतनाकोपकः सूरजाखेलनो बालगोपालकः पातु मां सर्वदा ॥", "meaning": "May the child Gopala protect me always: he who destroyed the hostile demons Dhenuka and Arishta, who killed Keshi and Kamsa, who plays the flute, who was angered by Putana, and who played on the banks of the Yamuna." },
+    { "dev": "विद्युदुद्योतवत्प्रस्फुरद्वाससं प्रावृडम्भोदवत्प्रोल्लसद्विग्रहम् ।\nवन्यया मालया शोभितोरःस्थलं लोहिताङ्घ्रिद्वयं वारिजाक्षं भजे ॥", "meaning": "I worship the lotus-eyed one, whose garment flashes like lightning, whose body glows like a rain cloud, whose chest is lovely with a garland of forest flowers, and whose two feet are reddish." },
+    { "dev": "कुञ्चितैः कुन्तलैर्भ्राजमानाननं रत्नमौलिं लसत्कुण्डलं गण्डयोः ।\nहारकेयूरकं कङ्कणप्रोज्ज्वलं किङ्किणीमञ्जुलं श्यामलं तं भजे ॥", "meaning": "I worship the dark one, whose face shines framed by curling locks, with a jewelled crown and earrings glinting on his cheeks, bright with necklaces, armlets and bracelets, and lovely with tinkling bells." },
+    { "dev": "अच्युतस्याष्टकं यः पठेदिष्टदं प्रेमतः प्रत्यहं पूरुषः सस्पृहम् ।\nवृत्ततः सुन्दरं कर्तृविश्वम्भरस्तस्य वश्यो हरिर्जायते सत्वरम् ॥", "meaning": "Whoever recites this beautiful hymn of eight verses to Achyuta every day, with love and longing, soon wins the heart of Hari, who sustains the universe." }
+  ],
+  "sources": [
+    { "title": "Sanskrit Documents", "url": "https://sanskritdocuments.org/doc_vishhnu/achyuta8.html", "compared": "All 9 verses. Small differences are listed under other readings." },
+    { "title": "Green Message", "url": "https://greenmesg.org/stotras/krishna/achyutashtakam.php", "compared": "All 9 verses. Small differences are listed under other readings." }
+  ],
+  "review": { "status": "draft" }
+}

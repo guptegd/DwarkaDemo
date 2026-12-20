@@ -1,0 +1,15 @@
+{
+  "type": "shloka", "title": "Vakratunda Mahakaya", "title_dev": "वक्रतुण्ड महाकाय", "language": "sa", "minutes": 1,
+  "intro": "A short prayer to Ganesh, traditionally recited before starting any new work, pooja or journey.",
+  "origin": "Traditional Sanskrit verse. The author is not known.",
+  "rights": "Traditional verse with no known author, in common use for generations.",
+  "labels": { "god": ["ganesh"], "festival": ["ganesh-chaturthi"], "problem": ["career-support", "studies"], "time": ["after-sunrise", "any-time"] },
+  "variants": "Some books read कोटिसूर्यसमप्रभ in the first line.",
+  "recite": "Say it once, with joined hands, before beginning a pooja, a lesson, a journey or any new piece of work. Many people say it three times. It is also the usual opening verse of a longer prayer session.",
+  "verses": [{ "dev": "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥", "meaning": "O Lord with the curved trunk and the great body, shining like a crore suns: please make all my work free of obstacles, always." }],
+  "sources": [
+    { "title": "shlokam.org", "url": "https://shlokam.org/shloka/vakrathunda-mahakaya.htm", "compared": "Both lines" },
+    { "title": "stotra.in", "url": "https://stotra.in/samskrit/dev/sri-ganesh/vakratunda-mahakaya", "compared": "Both lines" }
+  ],
+  "review": { "status": "draft" }
+}

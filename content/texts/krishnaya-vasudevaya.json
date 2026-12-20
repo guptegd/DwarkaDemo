@@ -1,0 +1,16 @@
+{
+  "type": "shloka", "title": "Krishnaya Vasudevaya", "title_dev": "कृष्णाय वासुदेवाय", "language": "sa", "minutes": 1,
+  "intro": "A short verse of surrender to Krishna as the one who takes away the troubles of those who bow to him. It is one of the most common Krishna prayers.",
+  "origin": "From the Bhagavata Purana (10.73.16), spoken by the kings freed from Jarasandha's prison.",
+  "rights": "Ancient Sanskrit verse. The meaning is written for this site.",
+  "recite": "Recited at any time, especially when troubled, and as part of daily prayers. Many repeat it 11 or 108 times on a tulsi mala, particularly on Ekadashi and Janmashtami.",
+  "labels": { "god": ["krishna"], "festival": ["ekadashi"], "problem": ["mental-stress", "enemies"], "time": ["any-time"] },
+  "verses": [
+    { "dev": "कृष्णाय वासुदेवाय हरये परमात्मने ।\nप्रणतक्लेशनाशाय गोविन्दाय नमो नमः ॥", "meaning": "To Krishna, son of Vasudeva, to Hari, the supreme Self, who destroys the suffering of all who bow to him, to Govinda: salutations, again and again." }
+  ],
+  "sources": [
+    { "title": "Bhagavata Purana 10.73.16, Vedabase", "url": "https://vedabase.io/en/library/sb/10/73/16/", "compared": "The whole verse. Matches." },
+    { "title": "shlokam.org", "url": "https://shlokam.org/shloka/krishnaya-vasudevaya-haraye.htm", "compared": "The whole verse. Matches, except that page splits प्रणतः क्लेशनाशाय." }
+  ],
+  "review": { "status": "draft" }
+}

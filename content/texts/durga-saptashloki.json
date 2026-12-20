@@ -1,0 +1,23 @@
+{
+  "type": "stotra", "title": "Durga Saptashloki", "title_dev": "दुर्गासप्तश्लोकी", "language": "sa", "minutes": 3,
+  "intro": "Seven verses chosen from the Devi Mahatmyam (Durga Saptashati), said to hold the essence of its seven hundred verses. It includes the well-known Sarvamangala Mangalye.",
+  "origin": "The verses come from the Devi Mahatmyam, part of the Markandeya Purana. In its opening dialogue, Shiva asks the Goddess for an easy path for this age, and she reveals these seven verses.",
+  "rights": "Ancient Sanskrit verses. The meanings are written for this site.",
+  "recite": "Recited every day of Navratri, on Tuesdays and Fridays, and by those who cannot recite the full Durga Saptashati. Light a lamp before Devi first. Once a day is usual; some recite it 3 or 7 times.",
+  "labels": { "god": ["durga"], "festival": ["navratri"], "problem": ["enemies", "health", "financial-difficulty", "mental-stress"], "time": ["after-sunrise", "after-sunset"] },
+  "variants": "Most books open with a short dialogue between Shiva and the Goddess and a dedication (viniyoga) beginning अस्य श्रीदुर्गासप्तश्लोकीस्तोत्रमन्त्रस्य, left out here. Verse 3 is also read गौरी, and verse 7 सर्वबाधा.",
+  "verses": [
+    { "dev": "ज्ञानिनामपि चेतांसि देवी भगवती हि सा ।\nबलादाकृष्य मोहाय महामाया प्रयच्छति ॥", "meaning": "That goddess, Mahamaya, draws away even the minds of the wise by force and casts them into delusion." },
+    { "dev": "दुर्गे स्मृता हरसि भीतिमशेषजन्तोः\nस्वस्थैः स्मृता मतिमतीव शुभां ददासि ।\nदारिद्र्यदुःखभयहारिणि का त्वदन्या\nसर्वोपकारकरणाय सदार्द्रचित्ता ॥", "meaning": "Durga, when remembered, you take away the fear of every being. When remembered by those at peace, you give them a mind full of goodness. Remover of poverty, pain and fear, who else but you has a heart always soft with the wish to help all?" },
+    { "dev": "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके ।\nशरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते ॥", "meaning": "You are the blessing in every blessing, the auspicious one, who fulfils every aim, the refuge, the three-eyed one, Gauri: Narayani, I bow to you." },
+    { "dev": "शरणागतदीनार्तपरित्राणपरायणे ।\nसर्वस्यार्तिहरे देवि नारायणि नमोऽस्तु ते ॥", "meaning": "You are devoted to saving the helpless and suffering who come to you for shelter, and you take away the pain of all: goddess Narayani, I bow to you." },
+    { "dev": "सर्वस्वरूपे सर्वेशे सर्वशक्तिसमन्विते ।\nभयेभ्यस्त्राहि नो देवि दुर्गे देवि नमोऽस्तु ते ॥", "meaning": "You are present in all forms, the ruler of all, possessing every power. Protect us from all fears, goddess. Durga, I bow to you." },
+    { "dev": "रोगानशेषानपहंसि तुष्टा\nरुष्टा तु कामान् सकलानभीष्टान् ।\nत्वामाश्रितानां न विपन्नराणां\nत्वामाश्रिता ह्याश्रयतां प्रयान्ति ॥", "meaning": "When pleased, you destroy every illness; when displeased, you take away every cherished hope. Those who take refuge in you meet no disaster; indeed, they become a refuge for others." },
+    { "dev": "सर्वाबाधाप्रशमनं त्रैलोक्यस्याखिलेश्वरि ।\nएवमेव त्वया कार्यमस्मद्वैरिविनाशनम् ॥", "meaning": "Queen of all, please calm every trouble of the three worlds in this way, and destroy our enemies." }
+  ],
+  "sources": [
+    { "title": "Sanskrit Documents", "url": "https://sanskritdocuments.org/doc_devii/durga7.html", "compared": "All 7 verses. Matches." },
+    { "title": "Stotra Nidhi", "url": "https://stotranidhi.com/sri-durga-sapta-shloki-in-sanskrit/", "compared": "All 7 verses. Matches, apart from the readings listed under other readings." }
+  ],
+  "review": { "status": "draft" }
+}

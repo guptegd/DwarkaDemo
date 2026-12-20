@@ -1,0 +1,17 @@
+{
+  "type": "shloka", "title": "Shri Rama Rama Rameti", "title_dev": "श्रीराम राम रामेति", "language": "sa", "minutes": 1,
+  "intro": "Shiva's words to Parvati that saying Ram's name three times is equal to reciting all thousand names of Vishnu. It is used as a short substitute when there is no time for the full Vishnu Sahasranama.",
+  "origin": "Part of the closing section of the Vishnu Sahasranama, from the Mahabharata (Anushasana Parva) tradition; it is also widely credited to the Padma Purana. It also ends the Ram Raksha Stotra.",
+  "rights": "Ancient Sanskrit verse. The meaning is written for this site.",
+  "recite": "Say it three times at any time, especially on Ram Navami, Ekadashi and Thursdays, or when you cannot recite the full Vishnu Sahasranama. Many repeat it 108 times on a mala.",
+  "labels": { "god": ["ram", "vishnu"], "festival": ["ram-navami", "ekadashi"], "problem": ["mental-stress"], "time": ["any-time"] },
+  "variants": "The Vishnu Sahasranama has श्रीराम राम रामेति; the Ram Raksha Stotra has राम रामेति रामेति. Both are common.",
+  "verses": [
+    { "dev": "श्रीराम राम रामेति रमे रामे मनोरमे ।\nसहस्रनाम तत्तुल्यं रामनाम वरानने ॥", "meaning": "O lovely Parvati, I delight in Ram by chanting 'Shri Rama, Rama, Rama'. The name of Ram is equal to the thousand names of Vishnu." }
+  ],
+  "sources": [
+    { "title": "Sanskrit Documents, Vishnu Sahasranama", "url": "https://sanskritdocuments.org/doc_vishhnu/vsahasranew.html", "compared": "Closing section, verse 27. Matches." },
+    { "title": "shlokam.org, Vishnu Sahasranamam", "url": "https://shlokam.org/shloka/vishnu-sahasranamam.htm", "compared": "Closing section, verse 27. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

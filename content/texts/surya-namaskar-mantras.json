@@ -1,0 +1,27 @@
+{
+  "type": "shloka", "title": "Surya Namaskar Mantras", "title_dev": "सूर्यनमस्कार मन्त्र", "language": "sa", "minutes": 2,
+  "intro": "Twelve names of Surya, the Sun, one said with each round of the sun salutation. Each name praises a different quality of the Sun: friend of all, giver of light, source of life.",
+  "origin": "Traditional names of Surya, drawn from the Vedas and Puranas, in the form used with the yoga practice of Surya Namaskar.",
+  "rights": "Traditional Sanskrit names. The meanings are written for this site.",
+  "recite": "Said at sunrise, facing the east, one name before each round of Surya Namaskar, so twelve rounds in all. Without the exercise, they can be said with joined hands while offering water to the rising sun (arghya), especially on Sundays and on Ratha Saptami.",
+  "labels": { "god": ["surya"], "problem": ["health", "career-support"], "time": ["before-sunrise", "after-sunrise"] },
+  "verses": [
+    { "dev": "ॐ मित्राय नमः ॥", "meaning": "Salutations to Mitra, the friend of all." },
+    { "dev": "ॐ रवये नमः ॥", "meaning": "Salutations to Ravi, the shining one." },
+    { "dev": "ॐ सूर्याय नमः ॥", "meaning": "Salutations to Surya, who moves all things to action." },
+    { "dev": "ॐ भानवे नमः ॥", "meaning": "Salutations to Bhanu, who gives light and beauty." },
+    { "dev": "ॐ खगाय नमः ॥", "meaning": "Salutations to Khaga, who moves across the sky." },
+    { "dev": "ॐ पूष्णे नमः ॥", "meaning": "Salutations to Pushan, who nourishes all." },
+    { "dev": "ॐ हिरण्यगर्भाय नमः ॥", "meaning": "Salutations to Hiranyagarbha, the golden source of creation." },
+    { "dev": "ॐ मरीचये नमः ॥", "meaning": "Salutations to Marichi, lord of the rays of dawn." },
+    { "dev": "ॐ आदित्याय नमः ॥", "meaning": "Salutations to Aditya, son of Aditi." },
+    { "dev": "ॐ सवित्रे नमः ॥", "meaning": "Salutations to Savitri, who brings all to life." },
+    { "dev": "ॐ अर्काय नमः ॥", "meaning": "Salutations to Arka, who is worthy of praise." },
+    { "dev": "ॐ भास्कराय नमः ॥", "meaning": "Salutations to Bhaskara, who gives wisdom and light." }
+  ],
+  "sources": [
+    { "title": "shlokam.org, Sri Surya Namaskara Mantram", "url": "https://shlokam.org/shloka/sri-surya-namaskara-mantram.htm", "compared": "All 12 names, same order. Matches." },
+    { "title": "Vaidika Vignanam, Sri Surya Namaskara Mantram", "url": "https://vignanam.org/samskritam/sri-surya-namaskara-mantram.html", "compared": "All 12 names, same order. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

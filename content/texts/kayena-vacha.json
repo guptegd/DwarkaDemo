@@ -1,0 +1,17 @@
+{
+  "type": "shloka", "title": "Kayena Vacha", "title_dev": "कायेन वाचा मनसेन्द्रियैर्वा", "language": "sa", "minutes": 1,
+  "intro": "A verse of surrender that offers everything one has done to Narayana. It closes almost every pooja, stotra recitation and Vishnu Sahasranama reading.",
+  "origin": "From the Bhagavata Purana (11.2.36), spoken by the sage Kavi to King Nimi.",
+  "rights": "Ancient Sanskrit verse. The meaning is written for this site.",
+  "recite": "Say it once at the very end of a pooja or recitation, with water in the right palm, then let the water fall in front of the deity as a sign of offering. Many also say it at night, offering the day's work.",
+  "labels": { "god": ["vishnu", "krishna"], "festival": ["ekadashi"], "problem": ["mental-stress"], "time": ["after-sunset", "any-time"] },
+  "variants": "This is the form used in daily worship. The Bhagavata itself differs in three places: वानुसृतस्वभावात् for वा प्रकृतेः स्वभावात्, करोति यद्यत् (one does) for करोमि यद्यत् (I do), and समर्पयेत्तत् (one should offer it) for समर्पयामि (I offer). Some families also say श्रीमन्नारायणायेति.",
+  "verses": [
+    { "dev": "कायेन वाचा मनसेन्द्रियैर्वा बुद्ध्यात्मना वा प्रकृतेः स्वभावात् ।\nकरोमि यद्यत्सकलं परस्मै नारायणायेति समर्पयामि ॥", "meaning": "Whatever I do, with my body, speech, mind or senses, with my intellect or my heart, or simply from my own nature: all of it I offer to the Supreme, to Narayana." }
+  ],
+  "sources": [
+    { "title": "Bhagavata Purana 11.2.36, Vedabase", "url": "https://vedabase.io/en/library/sb/11/2/36/", "compared": "The whole verse. Differs in three places, listed under other readings." },
+    { "title": "shlokam.org", "url": "https://shlokam.org/shloka/kayena-vacha.htm", "compared": "The whole verse. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

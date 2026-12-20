@@ -1,0 +1,31 @@
+{
+  "type": "stotra", "title": "Shri Suktam", "title_dev": "श्रीसूक्तम्", "language": "sa", "minutes": 5,
+  "intro": "The oldest hymn to Laxmi, asking Agni (Jataveda) to bring the golden goddess Shri, who never leaves, into the home, and to drive away misfortune (Alakshmi). It is chanted at nearly every Laxmi pooja.",
+  "origin": "A Vedic hymn found as an appendix (khila) to the Rig Veda, after hymn 5.87.",
+  "rights": "Vedic hymn, thousands of years old. The meanings are written for this site.",
+  "recite": "Chanted on Fridays, during Navratri and Diwali Laxmi Pujan, and while bathing the image of Laxmi (abhishek). It is traditionally learned from a teacher, with its Vedic rhythm. Many chant it once every Friday; for a special vow, 16 times, once for each step of the pooja.",
+  "labels": { "god": ["laxmi"], "festival": ["diwali", "navratri"], "problem": ["financial-difficulty", "career-support"], "time": ["after-sunrise", "after-sunset"] },
+  "variants": "This page gives the 15 main verses. Many books add further verses on the fruits of reciting it (phalashruti), not given here. Vedic accent marks are left out. Verse 3 is also read श्रीर्मादेवीर्जुषताम्.",
+  "verses": [
+    { "dev": "हिरण्यवर्णां हरिणीं सुवर्णरजतस्रजाम् ।\nचन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥", "meaning": "O Agni, bring to me Laxmi, golden in colour, graceful as a deer, wearing garlands of gold and silver, radiant like the moon, made of gold." },
+    { "dev": "तां म आवह जातवेदो लक्ष्मीमनपगामिनीम् ।\nयस्यां हिरण्यं विन्देयं गामश्वं पुरुषानहम् ॥", "meaning": "O Agni, bring to me that Laxmi who never leaves, through whom I may gain gold, cattle, horses and people around me." },
+    { "dev": "अश्वपूर्वां रथमध्यां हस्तिनादप्रबोधिनीम् ।\nश्रियं देवीमुपह्वये श्रीर्मा देवी जुषताम् ॥", "meaning": "I call the goddess Shri, who comes with horses in front and chariots in the middle, announced by the trumpeting of elephants. May the goddess Shri be pleased with me." },
+    { "dev": "कां सोस्मितां हिरण्यप्राकारामार्द्रां ज्वलन्तीं तृप्तां तर्पयन्तीम् ।\nपद्मेस्थितां पद्मवर्णां तामिहोपह्वये श्रियम् ॥", "meaning": "I call here Shri, the joyful one with a gentle smile, surrounded by gold, kind-hearted, shining, content and giving contentment, seated on a lotus and coloured like a lotus." },
+    { "dev": "चन्द्रां प्रभासां यशसा ज्वलन्तीं श्रियं लोके देवजुष्टामुदाराम् ।\nतां पद्मिनीमीं शरणमहं प्रपद्येऽलक्ष्मीर्मे नश्यतां त्वां वृणे ॥", "meaning": "I take refuge in Shri, lovely as the moon, brilliant, blazing with glory in the world, loved by the gods, generous, holding the lotus. May my misfortune be destroyed. I choose you." },
+    { "dev": "आदित्यवर्णे तपसोऽधिजातो वनस्पतिस्तव वृक्षोऽथ बिल्वः ।\nतस्य फलानि तपसा नुदन्तु मायान्तरायाश्च बाह्या अलक्ष्मीः ॥", "meaning": "You who shine like the sun: the bilva tree, lord of the forest, was born from your austerity. May its fruits, by that power, drive away the illusion and obstacles within me and the misfortune outside." },
+    { "dev": "उपैतु मां देवसखः कीर्तिश्च मणिना सह ।\nप्रादुर्भूतोऽस्मि राष्ट्रेऽस्मिन् कीर्तिमृद्धिं ददातु मे ॥", "meaning": "May the friend of the gods, Kubera, come to me with fame and the jewel. I am born in this land; may he grant me fame and abundance." },
+    { "dev": "क्षुत्पिपासामलां ज्येष्ठामलक्ष्मीं नाशयाम्यहम् ।\nअभूतिमसमृद्धिं च सर्वां निर्णुद मे गृहात् ॥", "meaning": "I destroy Alakshmi, Laxmi's elder sister, who is hunger, thirst and impurity. Drive all want and lack out of my home." },
+    { "dev": "गन्धद्वारां दुराधर्षां नित्यपुष्टां करीषिणीम् ।\nईश्वरीं सर्वभूतानां तामिहोपह्वये श्रियम् ॥", "meaning": "I call here Shri, who is known by her fragrance, who cannot be overcome, always flourishing, rich in cattle, the queen of all beings." },
+    { "dev": "मनसः काममाकूतिं वाचः सत्यमशीमहि ।\nपशूनां रूपमन्नस्य मयि श्रीः श्रयतां यशः ॥", "meaning": "May we gain what the mind wishes and intends, and truth in our speech. May Shri dwell in me as cattle, as food and as good name." },
+    { "dev": "कर्दमेन प्रजाभूता मयि सम्भव कर्दम ।\nश्रियं वासय मे कुले मातरं पद्ममालिनीम् ॥", "meaning": "Kardama, you through whom Laxmi has children: come and stay with me. Let Shri, the mother, garlanded with lotuses, live in my family." },
+    { "dev": "आपः सृजन्तु स्निग्धानि चिक्लीत वस मे गृहे ।\nनि च देवीं मातरं श्रियं वासय मे कुले ॥", "meaning": "May the waters bring forth gentle, nourishing things. Chiklita, son of Laxmi, live in my home, and let the goddess Shri, the mother, live in my family." },
+    { "dev": "आर्द्रां पुष्करिणीं पुष्टिं पिङ्गलां पद्ममालिनीम् ।\nचन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥", "meaning": "O Agni, bring to me Laxmi, kind and tender, rich as a lotus pond, nourishing, golden-hued, garlanded with lotuses, lovely as the moon, made of gold." },
+    { "dev": "आर्द्रां यः करिणीं यष्टिं सुवर्णां हेममालिनीम् ।\nसूर्यां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥", "meaning": "O Agni, bring to me Laxmi, kind and active, upright as a staff, golden, wearing a golden garland, shining like the sun, made of gold." },
+    { "dev": "तां म आवह जातवेदो लक्ष्मीमनपगामिनीम् ।\nयस्यां हिरण्यं प्रभूतं गावो दास्योऽश्वान्विन्देयं पुरुषानहम् ॥", "meaning": "O Agni, bring to me that Laxmi who never leaves, through whom I may gain gold in plenty, cattle, helpers, horses and people around me." }
+  ],
+  "sources": [
+    { "title": "Sanskrit Documents", "url": "https://sanskritdocuments.org/doc_veda/s-sukta.html", "compared": "All 15 verses. Matches, except the reading in verse 3." },
+    { "title": "Wikisource", "url": "https://sa.wikisource.org/wiki/श्रीसूक्तम्", "compared": "All 15 verses. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

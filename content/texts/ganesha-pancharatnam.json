@@ -1,0 +1,22 @@
+{
+  "type": "stotra", "title": "Ganesha Pancharatnam", "title_dev": "गणेशपञ्चरत्नम्", "language": "sa", "minutes": 4,
+  "intro": "Five 'jewel' verses to Ganesh, opening with Mudakaratta Modakam, and a sixth on the fruits of reciting them. Its quick, even rhythm makes it a favourite for group chanting.",
+  "origin": "Traditionally credited to Adi Shankaracharya (8th century).",
+  "rights": "Ancient Sanskrit hymn. The meanings are written for this site.",
+  "recite": "The last verse recommends reciting it every morning while keeping Ganesh in mind. It is also sung during Ganesh Chaturthi and before starting studies or a new venture. Once a day is usual.",
+  "labels": { "god": ["ganesh"], "festival": ["ganesh-chaturthi"], "problem": ["studies", "health", "career-support"], "time": ["before-sunrise", "after-sunrise"] },
+  "variants": "Verse 1 is also read विलासिलोकरञ्जकम्, and verse 6 प्रगायति in place of प्रजल्पति.",
+  "verses": [
+    { "dev": "मुदाकरात्तमोदकं सदा विमुक्तिसाधकं\nकलाधरावतंसकं विलासिलोकरक्षकम् ।\nअनायकैकनायकं विनाशितेभदैत्यकं\nनताशुभाशुनाशकं नमामि तं विनायकम् ॥", "meaning": "I bow to Vinayaka, who happily holds a modak in his hand and always leads us towards liberation; who wears the crescent moon as an ornament and protects the world in his play; the only leader of those who have no leader, who destroyed the elephant demon, and who quickly removes the misfortune of all who bow to him." },
+    { "dev": "नतेतरातिभीकरं नवोदितार्कभास्वरं\nनमत्सुरारिनिर्जरं नताधिकापदुद्धरम् ।\nसुरेश्वरं निधीश्वरं गजेश्वरं गणेश्वरं\nमहेश्वरं तमाश्रये परात्परं निरन्तरम् ॥", "meaning": "He is terrifying to those who will not bow, and shines like the rising sun. Gods and demons alike bow to him, and he lifts his devotees out of great trouble. Lord of the gods, lord of treasures, lord of elephants, lord of the ganas, the great lord, higher than the highest: I take refuge in him always." },
+    { "dev": "समस्तलोकशङ्करं निरस्तदैत्यकुञ्जरं\nदरेतरोदरं वरं वरेभवक्त्रमक्षरम् ।\nकृपाकरं क्षमाकरं मुदाकरं यशस्करं\nमनस्करं नमस्कृतां नमस्करोमि भास्वरम् ॥", "meaning": "He brings good to all the worlds and drove away the elephant demon. Big-bellied and excellent, with a noble elephant face, he is imperishable. Full of kindness and forgiveness, giver of joy and fame, he blesses the minds of those who bow to him. I bow to the radiant one." },
+    { "dev": "अकिञ्चनार्तिमार्जनं चिरन्तनोक्तिभाजनं\nपुरारिपूर्वनन्दनं सुरारिगर्वचर्वणम् ।\nप्रपञ्चनाशभीषणं धनञ्जयादिभूषणं\nकपोलदानवारणं भजे पुराणवारणम् ॥", "meaning": "He wipes away the suffering of the poor and is praised by the most ancient scriptures. He is the elder son of Shiva, who destroyed the three cities, and he crushes the pride of the demons. Fearsome at the dissolution of the world, adorned with serpents, his temples flowing like a mighty elephant's: I worship the ancient elephant-faced one." },
+    { "dev": "नितान्तकान्तदन्तकान्तिमन्तकान्तकात्मजं\nअचिन्त्यरूपमन्तहीनमन्तरायकृन्तनम् ।\nहृदन्तरे निरन्तरं वसन्तमेव योगिनां\nतमेकदन्तमेव तं विचिन्तयामि सन्ततम् ॥", "meaning": "His tusk shines with great beauty. He is the son of Shiva, who conquered death. His form is beyond thought and has no end, and he cuts through every obstacle. He lives always within the hearts of yogis. On him alone, the one-tusked, I meditate without ceasing." },
+    { "dev": "महागणेशपञ्चरत्नमादरेण योऽन्वहं\nप्रजल्पति प्रभातके हृदि स्मरन् गणेश्वरम् ।\nअरोगतामदोषतां सुसाहितीं सुपुत्रतां\nसमाहितायुरष्टभूतिमभ्युपैति सोऽचिरात् ॥", "meaning": "Whoever recites these five jewels of Mahaganesh with reverence every morning, keeping Ganapati in their heart, soon gains good health, freedom from faults, learning, good children, a long and steady life, and the eight kinds of prosperity." }
+  ],
+  "sources": [
+    { "title": "Sanskrit Documents", "url": "https://sanskritdocuments.org/doc_ganesha/ganesha5.html", "compared": "All 6 verses. Matches." },
+    { "title": "Stotra Nidhi", "url": "https://stotranidhi.com/ganesha-pancharatnam-in-sanskrit/", "compared": "All 6 verses. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

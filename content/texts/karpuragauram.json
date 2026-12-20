@@ -1,0 +1,16 @@
+{
+  "type": "shloka", "title": "Karpuragauram", "title_dev": "कर्पूरगौरं करुणावतारं", "language": "sa", "minutes": 1,
+  "intro": "A single verse to Shiva and Parvati. It is sung at the end of almost every aarti, in every home and temple, whichever god the aarti is for.",
+  "origin": "Traditional verse. It is often said to come from the Yajur Veda tradition, but its source is not certain.",
+  "rights": "Traditional verse, in common use for generations. The meaning is written for this site.",
+  "recite": "Sung after the aarti, while the lamp or camphor is still lit, morning and evening. Once is usual. It is also a short prayer to Shiva on its own at any time.",
+  "labels": { "god": ["shiva", "parvati"], "festival": ["mahashivratri"], "problem": ["mental-stress"], "time": ["after-sunrise", "after-sunset", "any-time"] },
+  "verses": [
+    { "dev": "कर्पूरगौरं करुणावतारं संसारसारं भुजगेन्द्रहारम् ।\nसदा वसन्तं हृदयारविन्दे भवं भवानीसहितं नमामि ॥", "meaning": "Fair as camphor, compassion in bodily form, the essence of the world, wearing the king of serpents as a garland, always dwelling in the lotus of the heart: I bow to Shiva together with Bhavani." }
+  ],
+  "sources": [
+    { "title": "shlokam.org", "url": "https://shlokam.org/shloka/karpura-gauram.htm", "compared": "The whole verse. Matches." },
+    { "title": "Green Message", "url": "https://greenmesg.org/stotras/shiva/karpura_gauram.php", "compared": "The whole verse. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "stotra", "title": "Hanumat Pancharatnam", "title_dev": "हनुमत्पञ्चरत्नम्", "language": "sa", "minutes": 2,
+  "intro": "Five 'jewel' verses on Hanuman, his devotion to Ram, his compassion and his strength, with a sixth on the fruit of reciting them.",
+  "origin": "Traditionally credited to Adi Shankaracharya (8th century).",
+  "rights": "Ancient Sanskrit hymn. The meanings are written for this site.",
+  "recite": "Recited on Tuesdays and Saturdays, on Hanuman Jayanti, and in times of difficulty. Once a day is usual. The last verse promises devotion to Ram to those who recite it.",
+  "labels": { "god": ["hanuman"], "festival": ["hanuman-jayanti"], "problem": ["enemies", "health", "mental-stress"], "time": ["after-sunrise", "after-sunset"] },
+  "variants": "Verse 5 is also read रविकरसदृक्षम्.",
+  "verses": [
+    { "dev": "वीताखिलविषयेच्छं जातानन्दाश्रुपुलकमत्यच्छम् ।\nसीतापतिदूताद्यं वातात्मजमद्य भावये हृद्यम् ॥", "meaning": "Today I hold in my heart the son of the wind god, free of every worldly desire, shedding tears of joy with his hair standing on end, utterly pure, first among the messengers of Sita's lord, and dear to the heart." },
+    { "dev": "तरुणारुणमुखकमलं करुणारसपूरपूरितापाङ्गम् ।\nसञ्जीवनमाशासे मञ्जुलमहिमानमञ्जनाभाग्यम् ॥", "meaning": "I look to him whose lotus face glows like the rising sun, whose glance overflows with compassion, who brings the dying back to life, whose greatness is lovely, and who is Anjana's good fortune." },
+    { "dev": "शम्बरवैरिशरातिगमम्बुजदलविपुललोचनोदारम् ।\nकम्बुगलमनिलदिष्टं बिम्बज्वलितोष्ठमेकमवलम्बे ॥", "meaning": "I hold on to him alone, who is beyond the arrows of the god of love, who has large eyes like lotus petals and a generous heart, a throat shaped like a conch, the blessing of the wind god, and lips red as the bimba fruit." },
+    { "dev": "दूरीकृतसीतार्तिः प्रकटीकृतरामवैभवस्फूर्तिः ।\nदारितदशमुखकीर्तिः पुरतो मम भातु हनुमतो मूर्तिः ॥", "meaning": "May the form of Hanuman shine before me: he who drove away Sita's grief, who made Ram's glory known, and who tore down the fame of ten-headed Ravana." },
+    { "dev": "वानरनिकराध्यक्षं दानवकुलकुमुदरविकरसदृशम् ।\nदीनजनावनदीक्षं पवनतपःपाकपुञ्जमद्राक्षम् ॥", "meaning": "I have seen him: leader of the monkey hosts, like the sun's rays that close the night-lilies of the demon clan, vowed to protect the helpless, the ripened fruit of the wind god's penance." },
+    { "dev": "एतत्पवनसुतस्य स्तोत्रं यः पठति पञ्चरत्नाख्यम् ।\nचिरमिह निखिलान्भोगान्भुङ्क्त्वा श्रीरामभक्तिभाग्भवति ॥", "meaning": "Whoever recites this hymn to the son of the wind, called the Five Jewels, enjoys every good thing in this world for a long time, and is blessed with devotion to Shri Ram." }
+  ],
+  "sources": [
+    { "title": "Sanskrit Documents", "url": "https://sanskritdocuments.org/doc_hanumaana/hanumatpancha.html", "compared": "All 6 verses. Matches, except the reading in verse 5 listed under other readings." },
+    { "title": "shlokam.org", "url": "https://shlokam.org/shloka/hanuman-pancharatnam.htm", "compared": "All 6 verses. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

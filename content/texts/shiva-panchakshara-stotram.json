@@ -1,0 +1,22 @@
+{
+  "type": "stotra", "title": "Shiva Panchakshara Stotram", "title_dev": "शिवपञ्चाक्षरस्तोत्रम्", "language": "sa", "minutes": 3,
+  "intro": "Five verses, one for each syllable of the mantra न-म-शि-वा-य (Namah Shivaya). Each verse begins with its syllable and ends by saluting Shiva as that syllable. It opens with Nagendraharaya Trilochanaya.",
+  "origin": "Traditionally credited to Adi Shankaracharya (8th century).",
+  "rights": "Ancient Sanskrit hymn. The meanings are written for this site.",
+  "recite": "Recited on Mondays, during the evening Pradosh time, through the month of Shravan and on Mahashivratri. It is often chanted while offering water or milk to a Shiva linga. Once is usual; some repeat it 3 or 11 times.",
+  "labels": { "god": ["shiva"], "festival": ["mahashivratri"], "problem": ["mental-stress", "health"], "time": ["after-sunrise", "before-sunset", "after-sunset"] },
+  "variants": "Verse 2 is also read मन्दारमुख्यबहुपुष्प, and verse 3 गौरीवदनाब्जबृन्द. Some books leave out the closing verse 6.",
+  "verses": [
+    { "dev": "नागेन्द्रहाराय त्रिलोचनाय भस्माङ्गरागाय महेश्वराय ।\nनित्याय शुद्धाय दिगम्बराय तस्मै नकाराय नमः शिवाय ॥", "meaning": "To him who wears the king of serpents as a garland, who has three eyes, whose body is smeared with sacred ash, the great lord, eternal and pure, clothed only by the sky: to Shiva, who is the syllable 'Na', salutations." },
+    { "dev": "मन्दाकिनीसलिलचन्दनचर्चिताय नन्दीश्वरप्रमथनाथमहेश्वराय ।\nमन्दारपुष्पबहुपुष्पसुपूजिताय तस्मै मकाराय नमः शिवाय ॥", "meaning": "To him who is anointed with the water of the Ganga and with sandal paste, the great lord of Nandi and of all his attendants, worshipped with mandara and many other flowers: to Shiva, who is the syllable 'Ma', salutations." },
+    { "dev": "शिवाय गौरीवदनाब्जवृन्दसूर्याय दक्षाध्वरनाशकाय ।\nश्रीनीलकण्ठाय वृषध्वजाय तस्मै शिकाराय नमः शिवाय ॥", "meaning": "To the auspicious one, who is like the sun that makes the lotus face of Gauri bloom, who ended the sacrifice of Daksha, whose throat is blue, and whose banner bears the bull: to Shiva, who is the syllable 'Shi', salutations." },
+    { "dev": "वसिष्ठकुम्भोद्भवगौतमार्यमुनीन्द्रदेवार्चितशेखराय ।\nचन्द्रार्कवैश्वानरलोचनाय तस्मै वकाराय नमः शिवाय ॥", "meaning": "To him whose head is worshipped by Vasishtha, Agastya, Gautama and the other great sages and gods, whose three eyes are the moon, the sun and fire: to Shiva, who is the syllable 'Va', salutations." },
+    { "dev": "यक्षस्वरूपाय जटाधराय पिनाकहस्ताय सनातनाय ।\nदिव्याय देवाय दिगम्बराय तस्मै यकाराय नमः शिवाय ॥", "meaning": "To him who took the form of a yaksha, who wears matted hair and holds the Pinaka bow, the eternal one, divine, the god clothed by the sky: to Shiva, who is the syllable 'Ya', salutations." },
+    { "dev": "पञ्चाक्षरमिदं पुण्यं यः पठेच्छिवसन्निधौ ।\nशिवलोकमवाप्नोति शिवेन सह मोदते ॥", "meaning": "Whoever recites this sacred hymn of five syllables near Shiva reaches the world of Shiva and rejoices with him." }
+  ],
+  "sources": [
+    { "title": "Sanskrit Documents", "url": "https://sanskritdocuments.org/doc_shiva/panch.html", "compared": "All 6 verses (verses 3 to 5 from its English-letter version). Matches." },
+    { "title": "Stotra Nidhi", "url": "https://stotranidhi.com/shiva-panchakshara-stotram-in-sanskrit/", "compared": "Verses 1 to 5; it does not have verse 6. Small differences are listed under other readings." }
+  ],
+  "review": { "status": "draft" }
+}

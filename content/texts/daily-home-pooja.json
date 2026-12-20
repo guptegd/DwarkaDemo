@@ -1,0 +1,26 @@
+{
+  "type": "pooja", "title": "Daily home pooja", "title_dev": "नित्य पूजा", "language": "sa", "minutes": 15,
+  "intro": "A simple pooja with five offerings (panchopachara), suited to any deity in the home shrine.",
+  "origin": "The five offerings are a widely used short form of the sixteen-step pooja.",
+  "rights": "Traditional offering words. The steps are written for this site.",
+  "labels": { "god": ["ganesh", "vishnu", "shiva", "laxmi"], "problem": ["mental-stress"], "time": ["after-sunrise"] },
+  "who": "A family can do this on its own. No priest is needed.",
+  "caution": "Keep the lamp and incense on heatproof holders, away from cloth, and stay in the room while they burn.",
+  "variants": "The order and the offering words differ between regions and families. Follow your family's custom where it differs.",
+  "things": ["Picture or murti of the deity", "Water", "Sandalwood paste or kumkum", "Flowers", "Incense", "Lamp with ghee or oil", "Fruit or a sweet"],
+  "steps": [
+    { "title": "Get ready", "body": "Bathe, wear clean clothes and clean the shrine. Sit facing the deity." },
+    { "title": "Remember Ganesh first", "body": "Join your hands and ask for the pooja to go without obstacles.", "dev": "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥" },
+    { "title": "Offer sandalwood paste", "body": "Apply a little paste or kumkum to the deity. Say the deity's name before these words.", "dev": "गन्धं समर्पयामि" },
+    { "title": "Offer flowers", "body": "Place fresh flowers at the feet of the deity.", "dev": "पुष्पैः पूजयामि" },
+    { "title": "Offer incense", "body": "Light the incense and move it in a slow circle.", "dev": "धूपमाघ्रापयामि" },
+    { "title": "Offer the lamp", "body": "Light the lamp and show it to the deity.", "dev": "दीपं दर्शयामि" },
+    { "title": "Offer food", "body": "Place the fruit or sweet before the deity and sprinkle a little water around it.", "dev": "नैवेद्यं निवेदयामि" },
+    { "title": "Finish", "body": "Sing an aarti if you wish, bow, and share the food as prasad." }
+  ],
+  "sources": [
+    { "title": "Hindu American Foundation, Puja at Home", "url": "https://www.hinduamerican.org/?p=25222", "compared": "The five offering phrases, from scholarly English letters" },
+    { "title": "Hindupedia, Pancopacaras", "url": "https://hindupedia.com/en/Pa%C3%B1copac%C4%81ras", "compared": "The five offerings and their order. The offering phrases still need a second source." }
+  ],
+  "review": { "status": "draft" }
+}

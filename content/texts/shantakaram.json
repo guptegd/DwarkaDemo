@@ -1,0 +1,16 @@
+{
+  "type": "shloka", "title": "Shantakaram Bhujagashayanam", "title_dev": "शान्ताकारं भुजगशयनं", "language": "sa", "minutes": 1,
+  "intro": "The best-known meditation verse on Vishnu, describing him peaceful and resting on the serpent Shesha. It opens many Vishnu poojas and is often taught to children first.",
+  "origin": "Traditional dhyana (meditation) verse. Its author is not known.",
+  "rights": "Traditional verse, in common use for generations. The meaning is written for this site.",
+  "recite": "Recited at the start of Vishnu pooja, before reading the Vishnu Sahasranama, and as a morning prayer. It is especially common on Ekadashi and Thursdays. Say it once, picturing the form it describes.",
+  "labels": { "god": ["vishnu"], "festival": ["ekadashi"], "problem": ["mental-stress"], "time": ["after-sunrise", "any-time"] },
+  "verses": [
+    { "dev": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं\nविश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम् ।\nलक्ष्मीकान्तं कमलनयनं योगिभिर्ध्यानगम्यं\nवन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम् ॥", "meaning": "Peaceful in form, resting on the serpent, with a lotus at his navel, lord of the gods, support of the universe, vast as the sky, dark as a rain cloud, with an auspicious body, beloved of Laxmi, lotus-eyed, reached by yogis in meditation: I bow to Vishnu, who removes the fear of worldly life, the one lord of all the worlds." }
+  ],
+  "sources": [
+    { "title": "Green Message", "url": "https://www.greenmesg.org/stotras/vishnu/shantakaram_bhujagashayanam.php", "compared": "The whole verse. Matches." },
+    { "title": "Stotra Ratnavali (stotra.in)", "url": "https://stotra.in/samskrit/dev/sri-vishnu/shantakaram-bhujagashayanam", "compared": "The whole verse. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

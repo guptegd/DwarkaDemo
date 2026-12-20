@@ -1,0 +1,17 @@
+{
+  "type": "shloka", "title": "Mahamrityunjaya Mantra", "title_dev": "महामृत्युञ्जय मन्त्र", "language": "sa", "minutes": 1,
+  "intro": "The 'great death-conquering' mantra, addressed to Shiva as Tryambaka, the three-eyed one. It is a prayer for health, long life and freedom from the fear of death.",
+  "origin": "Rig Veda 7.59.12, credited to the sage Vasishtha. It also appears in the Yajur Veda.",
+  "rights": "Vedic mantra, thousands of years old. The meaning is written for this site.",
+  "recite": "Chanted any time, and especially for someone who is ill, before travel, on Mondays and on Mahashivratri. It is usually repeated 11, 21 or 108 times, counting on a rudraksha mala. Chant it slowly and clearly; the vowel lengths matter.",
+  "labels": { "god": ["shiva"], "festival": ["mahashivratri"], "problem": ["health", "mental-stress"], "time": ["any-time", "before-sunrise"] },
+  "variants": "Vedic accent marks are left out. Many people begin with ॐ, as here; the Vedic text itself starts at त्र्यम्बकम्.",
+  "verses": [
+    { "dev": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् ।\nउर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात् ॥", "meaning": "We worship the three-eyed one, who is fragrant and who nourishes all beings. As a ripe cucumber is freed from its vine, may he free us from death, and not from immortality." }
+  ],
+  "sources": [
+    { "title": "Wikisource, Rig Veda Mandala 7 Sukta 59", "url": "https://sa.wikisource.org/wiki/ऋग्वेदः_सूक्तं_७.५९", "compared": "Verse 12. Matches, without the opening ॐ." },
+    { "title": "shlokam.org", "url": "https://shlokam.org/shloka/tryambakam-yajamahe.htm", "compared": "The whole mantra. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

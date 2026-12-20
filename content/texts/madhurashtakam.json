@@ -1,0 +1,23 @@
+{
+  "type": "stotra", "title": "Madhurashtakam", "title_dev": "मधुराष्टकम्", "language": "sa", "minutes": 3,
+  "intro": "Eight verses saying that everything about Krishna is sweet (madhura): his lips, his walk, his flute, the Yamuna and the cows. Each verse ends 'everything about the lord of sweetness is sweet'.",
+  "origin": "Composed by Shri Vallabhacharya (1479 to 1531), founder of the Pushti Marg tradition.",
+  "rights": "Sanskrit hymn from the 15th to 16th century, long out of copyright. The meanings are written for this site.",
+  "recite": "Sung in morning and evening prayers to Krishna, and especially on Janmashtami and Ekadashi. It is usually sung to a gentle tune rather than chanted, and once through is usual.",
+  "labels": { "god": ["krishna"], "festival": ["ekadashi"], "problem": ["mental-stress"], "time": ["after-sunrise", "after-sunset"] },
+  "verses": [
+    { "dev": "अधरं मधुरं वदनं मधुरं नयनं मधुरं हसितं मधुरम् ।\nहृदयं मधुरं गमनं मधुरं मधुराधिपतेरखिलं मधुरम् ॥", "meaning": "His lips are sweet, his face is sweet, his eyes are sweet, his smile is sweet. His heart is sweet, his walk is sweet. Everything about the lord of sweetness is sweet." },
+    { "dev": "वचनं मधुरं चरितं मधुरं वसनं मधुरं वलितं मधुरम् ।\nचलितं मधुरं भ्रमितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥", "meaning": "His words are sweet, his deeds are sweet, his clothes are sweet, the way he turns is sweet. His movements are sweet, his wanderings are sweet. Everything about the lord of sweetness is sweet." },
+    { "dev": "वेणुर्मधुरो रेणुर्मधुरः पाणिर्मधुरः पादौ मधुरौ ।\nनृत्यं मधुरं सख्यं मधुरं मधुराधिपतेरखिलं मधुरम् ॥", "meaning": "His flute is sweet, the dust of his feet is sweet, his hands are sweet, his feet are sweet. His dance is sweet, his friendship is sweet. Everything about the lord of sweetness is sweet." },
+    { "dev": "गीतं मधुरं पीतं मधुरं भुक्तं मधुरं सुप्तं मधुरम् ।\nरूपं मधुरं तिलकं मधुरं मधुराधिपतेरखिलं मधुरम् ॥", "meaning": "His song is sweet, his yellow garment is sweet, his eating is sweet, his sleep is sweet. His form is sweet, the mark on his forehead is sweet. Everything about the lord of sweetness is sweet." },
+    { "dev": "करणं मधुरं तरणं मधुरं हरणं मधुरं रमणं मधुरम् ।\nवमितं मधुरं शमितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥", "meaning": "His actions are sweet, his saving of others is sweet, his stealing is sweet, his play is sweet. What he gives out is sweet, his calm is sweet. Everything about the lord of sweetness is sweet." },
+    { "dev": "गुञ्जा मधुरा माला मधुरा यमुना मधुरा वीची मधुरा ।\nसलिलं मधुरं कमलं मधुरं मधुराधिपतेरखिलं मधुरम् ॥", "meaning": "His gunja-berry necklace is sweet, his garland is sweet, the Yamuna is sweet, its waves are sweet. Its water is sweet, its lotuses are sweet. Everything about the lord of sweetness is sweet." },
+    { "dev": "गोपी मधुरा लीला मधुरा युक्तं मधुरं मुक्तं मधुरम् ।\nदृष्टं मधुरं शिष्टं मधुरं मधुराधिपतेरखिलं मधुरम् ॥", "meaning": "The gopis are sweet, his divine play is sweet, his meeting is sweet, his parting is sweet. His glance is sweet, his manners are sweet. Everything about the lord of sweetness is sweet." },
+    { "dev": "गोपा मधुरा गावो मधुरा यष्टिर्मधुरा सृष्टिर्मधुरा ।\nदलितं मधुरं फलितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥", "meaning": "The cowherd boys are sweet, the cows are sweet, his herding stick is sweet, his creation is sweet. What he crushes is sweet, what he brings to fruit is sweet. Everything about the lord of sweetness is sweet." }
+  ],
+  "sources": [
+    { "title": "Sanskrit Documents", "url": "https://sanskritdocuments.org/doc_vishhnu/madhurst.html", "compared": "All 8 verses. Matches." },
+    { "title": "Green Message", "url": "https://www.greenmesg.org/stotras/krishna/madhurashtakam.php", "compared": "All 8 verses. Matches." }
+  ],
+  "review": { "status": "draft" }
+}

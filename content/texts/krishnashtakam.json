@@ -1,0 +1,25 @@
+{
+  "type": "stotra", "title": "Krishnashtakam", "title_dev": "कृष्णाष्टकम्", "language": "sa", "minutes": 3,
+  "intro": "Eight verses describing Krishna's form, each ending 'I bow to Krishna, the teacher of the world' (Krishnam vande jagadgurum). It opens with Vasudeva Sutam Devam.",
+  "origin": "Traditional. It is often credited to Adi Shankaracharya, but the attribution is not certain.",
+  "rights": "Traditional Sanskrit hymn. The meanings are written for this site.",
+  "recite": "The last verse recommends reciting it on rising in the morning. It is also recited on Janmashtami, Ekadashi and Wednesdays. Once is usual. The first verse on its own is a common short prayer to Krishna.",
+  "labels": { "god": ["krishna"], "festival": ["ekadashi"], "problem": ["mental-stress", "enemies"], "time": ["before-sunrise", "after-sunrise"] },
+  "variants": "Verse 4 is also read बर्हिपिच्छावचूडाङ्गं. Some books write रुक्मिणीकेळि in verse 6.",
+  "verses": [
+    { "dev": "वसुदेवसुतं देवं कंसचाणूरमर्दनम् ।\nदेवकीपरमानन्दं कृष्णं वन्दे जगद्गुरुम् ॥", "meaning": "The divine son of Vasudeva, who crushed Kamsa and the wrestler Chanura, the supreme joy of Devaki: I bow to Krishna, teacher of the world." },
+    { "dev": "अतसीपुष्पसङ्काशं हारनूपुरशोभितम् ।\nरत्नकङ्कणकेयूरं कृष्णं वन्दे जगद्गुरुम् ॥", "meaning": "Dark blue like the flax flower, beautiful with necklaces and anklets, wearing jewelled bracelets and armlets: I bow to Krishna, teacher of the world." },
+    { "dev": "कुटिलालकसंयुक्तं पूर्णचन्द्रनिभाननम् ।\nविलसत्कुण्डलधरं कृष्णं वन्दे जगद्गुरुम् ॥", "meaning": "With curling locks of hair, a face like the full moon, and shining earrings: I bow to Krishna, teacher of the world." },
+    { "dev": "मन्दारगन्धसंयुक्तं चारुहासं चतुर्भुजम् ।\nबर्हिपिञ्छावचूडाङ्गं कृष्णं वन्दे जगद्गुरुम् ॥", "meaning": "Fragrant with mandara flowers, with a lovely smile and four arms, a peacock feather in his hair: I bow to Krishna, teacher of the world." },
+    { "dev": "उत्फुल्लपद्मपत्राक्षं नीलजीमूतसन्निभम् ।\nयादवानां शिरोरत्नं कृष्णं वन्दे जगद्गुरुम् ॥", "meaning": "With eyes like the petals of a full-blown lotus, dark like a blue rain cloud, the crest jewel of the Yadavas: I bow to Krishna, teacher of the world." },
+    { "dev": "रुक्मिणीकेलिसंयुक्तं पीताम्बरसुशोभितम् ।\nअवाप्ततुलसीगन्धं कृष्णं वन्दे जगद्गुरुम् ॥", "meaning": "Playing with Rukmini, beautiful in yellow silk, carrying the fragrance of tulsi: I bow to Krishna, teacher of the world." },
+    { "dev": "गोपिकानां कुचद्वन्द्वकुङ्कुमाङ्कितवक्षसम् ।\nश्रीनिकेतं महेष्वासं कृष्णं वन्दे जगद्गुरुम् ॥", "meaning": "His chest marked with kumkum from the embrace of the gopis, the home of Laxmi, the great archer: I bow to Krishna, teacher of the world." },
+    { "dev": "श्रीवत्साङ्कं महोरस्कं वनमालाविराजितम् ।\nशङ्खचक्रधरं देवं कृष्णं वन्दे जगद्गुरुम् ॥", "meaning": "Bearing the Shrivatsa mark on his broad chest, shining with a garland of forest flowers, the god who holds the conch and the discus: I bow to Krishna, teacher of the world." },
+    { "dev": "कृष्णाष्टकमिदं पुण्यं प्रातरुत्थाय यः पठेत् ।\nकोटिजन्मकृतं पापं स्मरणेन विनश्यति ॥", "meaning": "Whoever recites these eight sacred verses to Krishna on rising in the morning is freed, simply by remembering him, from the sins of ten million lives." }
+  ],
+  "sources": [
+    { "title": "Sanskrit Documents, Shrikrishna Ashtakam 3", "url": "https://sanskritdocuments.org/doc_vishhnu/krishna8-3.html", "compared": "All 9 verses. Matches, apart from the reading in verse 4 listed under other readings." },
+    { "title": "shlokam.org", "url": "https://shlokam.org/krishnashtakam/", "compared": "All 9 verses. Matches, apart from two spelling slips on that page (verses 2 and 9)." }
+  ],
+  "review": { "status": "draft" }
+}
