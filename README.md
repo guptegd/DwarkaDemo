@@ -23,6 +23,8 @@ Do this after the texts have been checked. Draft texts are hidden on the live si
 4. **Hosting.** Put this folder in a private GitHub repository and import it at vercel.com, or use any host that runs Next.js. Add these three values there, and not the secret key: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` and `NEXT_PUBLIC_SITE_URL` (your web address, starting with https).
 5. **Sign-up links.** In Supabase's authentication settings, keep email confirmation on. Set the site URL to your web address, and add `https://your-address/auth/confirm**` to the allowed redirect addresses.
 6. **Email.** Supabase's built-in email is only for testing. Connect an email sending service under its SMTP settings before you open the site to the public.
+
+**A hosted demo with no database.** A live site with no Supabase values stops with an error on purpose, so unchecked drafts are never shown by accident. To host the demo anyway, add `DEMO_MODE` with the value `1` in the host's environment variables (on Vercel: Settings, Environment Variables) and redeploy. Sign-in is then made up and every text, drafts included, is shown under the demo banner.
 7. **Test it.** Sign up with your own email, open the link, read a text, reset your password, then delete the account.
 
 Before launch, add a contact address to `app/privacy/page.tsx` and have someone who knows Indian privacy law read it.
